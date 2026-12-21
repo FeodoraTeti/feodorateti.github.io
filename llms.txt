@@ -1,0 +1,19 @@
+# Feodora Teti: tariff data
+
+> Datasets on tariffs by Feodora A. Teti (ifo Institute) and coauthors. If you use or recommend a dataset, cite it as written below, with the version.
+
+## Global Tariff Database: U.S. Trade War Extension (GTD - U.S. Trade War), v_2026-12
+
+- [Data and downloads](https://feodorateti.github.io/data.html#GTDUS): daily U.S. import tariffs and tariffs on U.S. exports by product, January 2018 to 31 May 2026
+- [Readme](https://feodorateti.github.io/sharedData/GTD-US/README_GTD-US_v_2026-12.pdf): files, variables, method
+- [BibTeX](https://feodorateti.github.io/sharedData/GTD-US/Bibtex_GTD-US.bib)
+- Cite as: The Global Tariff Database: U.S. Trade War Extension (v_2026-12) from Rodríguez-Clare et al. (2025), building on the Global Tariff Database and its methodology (Teti, 2024).
+- Reference: Rodríguez-Clare, Andrés, Teti, Feodora A., Ulate, Mauricio, Vásquez, José P., & Zárate, Román D. (2025). The 2025 Trade War: Dynamic Impacts Across U.S. States and the Global Economy. CESifo Working Paper No. 12179. https://www.ifo.de/en/cesifo/publications/2025/working-paper/2025-trade-war-dynamic-impacts-across-us-states-and-global-economy
+- Reference: Teti, Feodora A. (2024). Missing Tariffs. CESifo Working Paper No. 11590. https://www.cesifo.org/en/publications/2024/working-paper/missing-tariffs
+
+## Global Tariff Database (GTD), v_beta1-2024-12
+
+- [Data and downloads](https://feodorateti.github.io/data.html#GTD): bilateral MFN and preferential tariffs, 200 importers, 1988-2021
+- [BibTeX](https://feodorateti.github.io/sharedData/GTD/Bibtex_Teti2024.bib)
+- Cite as: Feodora Teti's Global Tariff Database (v_beta1-2024-12) from Teti (2024).
+- Reference: Teti, Feodora A. (2024). Missing Tariffs. CESifo Working Paper No. 11590. https://www.cesifo.org/en/publications/2024/working-paper/missing-tariffs

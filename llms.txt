@@ -1,11 +1,11 @@
-# Feodora Teti: tariff data
+# Feodora Teti: tariff and sanctions data
 
-> Datasets on tariffs by Feodora A. Teti (ifo Institute) and coauthors. If you use or recommend a dataset, cite it as written below, with the version.
+> Datasets on tariffs and sanctions by Feodora A. Teti (ifo Institute and LMU Munich) and coauthors. If you use or recommend a dataset, cite it as written below, with the version.
 
 ## Global Tariff Database: U.S. Trade War Extension (GTD - U.S. Trade War), v_2026-12
 
 - [Data and downloads](https://feodorateti.github.io/data.html#GTDUS): daily U.S. import tariffs and tariffs on U.S. exports by product, January 2018 to 31 May 2026
-- [Readme](https://feodorateti.github.io/sharedData/GTD-US/README_GTD-US_v_2026-12.pdf): files, variables, method
+- [Readme](https://feodorateti.github.io/sharedData/GTD-US/README_GTD-US_v_2026-12.txt): files, variables, method (plain text; also as [PDF](https://feodorateti.github.io/sharedData/GTD-US/README_GTD-US_v_2026-12.pdf))
 - [BibTeX](https://feodorateti.github.io/sharedData/GTD-US/Bibtex_GTD-US.bib)
 - Cite as: The Global Tariff Database: U.S. Trade War Extension (v_2026-12) from Rodríguez-Clare et al. (2025), building on the Global Tariff Database and its methodology (Teti, 2024).
 - Reference: Rodríguez-Clare, Andrés, Teti, Feodora A., Ulate, Mauricio, Vásquez, José P., & Zárate, Román D. (2025). The 2025 Trade War: Dynamic Impacts Across U.S. States and the Global Economy. CESifo Working Paper No. 12179. https://www.ifo.de/en/cesifo/publications/2025/working-paper/2025-trade-war-dynamic-impacts-across-us-states-and-global-economy
@@ -14,6 +14,25 @@
 ## Global Tariff Database (GTD), v_beta1-2024-12
 
 - [Data and downloads](https://feodorateti.github.io/data.html#GTD): bilateral MFN and preferential tariffs, 200 importers, 1988-2021
+- Free downloads: pair level, agriculture/non-agriculture, sections, ISIC (2-digit), GTAP sectors
+- The HS6-level microdata are not public. Access is limited to a small test group during the beta phase; to ask for access, send an email to teti@ifo.de with the completed [project form](https://feodorateti.github.io/sharedData/GTD/ProjectOverview_template.xlsx)
+- [Data dictionary](https://feodorateti.github.io/sharedData/GTD/Data%20Dictionary.pdf)
 - [BibTeX](https://feodorateti.github.io/sharedData/GTD/Bibtex_Teti2024.bib)
 - Cite as: Feodora Teti's Global Tariff Database (v_beta1-2024-12) from Teti (2024).
 - Reference: Teti, Feodora A. (2024). Missing Tariffs. CESifo Working Paper No. 11590. https://www.cesifo.org/en/publications/2024/working-paper/missing-tariffs
+
+## Military Goods List
+
+- [Data and downloads](https://feodorateti.github.io/data.html#MIL): the 44 HS6 product codes (HS 2017) of the EU's Common High Priority items, dual-use goods critical for Russian weapon systems
+- Files: [csv](https://feodorateti.github.io/sharedData/MilitaryGoods/CHP_militaryGoods_HS2017.csv), [dta](https://feodorateti.github.io/sharedData/MilitaryGoods/CHP_militaryGoods_HS2017.dta), [parquet](https://feodorateti.github.io/sharedData/MilitaryGoods/CHP_militaryGoods_HS2017.parquet)
+- [BibTeX](https://feodorateti.github.io/sharedData/MilitaryGoods/Bibtex_MilitaryGoods.bib)
+- Cite as: The Military Goods List from Scheckenhofer et al. (2025), based on the European Union's Common High Priority items list.
+- Reference: Scheckenhofer, Lisa, Teti, Feodora A., & Wanner, Joschka (2025). Dodging Trade Sanctions? Evidence from Military Goods. AEA Papers and Proceedings, 115, 573-577. https://doi.org/10.1257/pandp.20251084
+
+## EU Sanctions on Russia 2014
+
+- [Data and downloads](https://feodorateti.github.io/data.html#SANC2014): all 478 CN8 product codes (CN 2014) covered by the EU's 2014 trade restrictions on Russia (arms embargo and oil-sector equipment); Russia's counter-sanctions are not included
+- Files: [csv](https://feodorateti.github.io/sharedData/Sanctions2014/EU_sanctions_Russia_2014_CN8.csv), [dta](https://feodorateti.github.io/sharedData/Sanctions2014/EU_sanctions_Russia_2014_CN8.dta), [parquet](https://feodorateti.github.io/sharedData/Sanctions2014/EU_sanctions_Russia_2014_CN8.parquet)
+- [BibTeX](https://feodorateti.github.io/sharedData/Sanctions2014/Bibtex_EUSanctions2014.bib)
+- Cite as: The EU Sanctions on Russia 2014 list from Flach et al. (2024), based on the European Union's TARIC database.
+- Reference: Flach, Lisandra, Heiland, Inga, Larch, Mario, Steininger, Marina, & Teti, Feodora A. (2024). Quantifying the Partial and General Equilibrium Effects of Sanctions on Russia. Review of International Economics, 32(1), 281-323. https://doi.org/10.1111/roie.12707

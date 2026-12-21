@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://feodorateti.github.io/sitemap.xml

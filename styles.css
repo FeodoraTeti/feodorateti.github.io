@@ -249,6 +249,9 @@ nav ul li a:hover {
   font-weight: 600;
   white-space: nowrap; /* keep each link name on one line (e.g. "GTD: U.S. Trade War") */
 }
+.news-note {
+  white-space: nowrap; /* never split "(to May 26)" across lines */
+}
 
 /* Paper entries: clear hierarchy, title larger than the details
    - title (the link directly inside h3): 15px semibold, blue
